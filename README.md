@@ -1,5 +1,11 @@
 # portfolio-starter-kit
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build portfolio-starter-kit on Orunbase →](https://orunbase.com/baselines/portfolio-starter-kit/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Vercel's [Portfolio Blog Starter](https://github.com/vercel/examples/tree/main/solutions/blog)
 (the "Portfolio Starter Kit" template) — MDX posts, syntax highlighting,
 an RSS feed, a sitemap, JSON-LD and dynamic Open Graph images — running on
